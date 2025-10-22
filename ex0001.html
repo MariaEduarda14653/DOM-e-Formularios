@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM e Formulários</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <script type="text/javascript" src="js/ex001.js"></script>
+    <script type="text/javascript" src="js/ex004.js"></script>
+    <script type="text/javascript" src="js/ex005.js"></script>
+  
+    
+</head>
+<body>
+        <h1>DOM e Formulários</h1>
+        <h2>DOM</h2>
+        <p>
+            DOM - Data Object Model é uma API(Application Programming Interface) que visa simplificar a forma de acessar a estrutura de um documento HTML. Facilitando criar, modificar, adicionar, retirar e manipular elementos HTML.
+        </p>
+        <h2>Formulários</h2>
+        <p>São elementos HTML que possibilita a interação do úsuario com a pagina web. Como exemplo temos caixas de texto, botões, caixas de seleção dentre outros. As tags form, label, imput, são tags de elemntos de formulários.
+             </p>
+            <h2>Exemplo</h2>
+        <p>
+            Construa uma interface para que sejam digitados dois números e somados.
+        </p>
+        <p>
+            <label for="primeirovalor">Digite o valor: </label>
+            <input type="text" id="primeirovalor"><br><br>
+
+            <label for="segundovalor">Digite o valor: </label>
+            <input type="text" id="segundovalor"><br>
+
+            <input type="button" id="btnsomar" value="SOMAR" onclick="somar()">
+            <input type="button" id="btnsubtrair" value="SUBTRAIR" onclick="subtrair()">
+            <input type="button" id="btnmultiplicar" value="MULTIPLICAR" onclick="multiplicar()">            
+            <input type="button" id="btndividir" value="DIVIDIR" onclick="dividir()">
+            <div id="resultadosoma">
+
+            </div>
+            <div id="resultadosub">
+
+            </div>
+            <div id="resultadomult">
+
+            </div>
+            <div id="resultadodiv">
+
+            </div>
+        </p>
+    
+         <h1>Exercício 2</h1>
+    <p>Crie um novo documento HTML em que o usuário digite o valor da cotação do dolar, e o valor em reais e converta para dolar.</p>
+    <p>
+        <label for="ctcDolar">Digite a cotação do dólar</label>
+        <input type="text" id="dolar"><br>
+        <label for="real">Digite o valor em Real:</label>
+        <input type="text" id="real"><br>
+        <input type="button" value="Coverter" id="btnconv" onclick="conversao()">
+        <div id="resultadoconv"></div>
+    </p>
+
+    <H1>Exercício 3</H1>
+    <p>Crie um novo documento HTML onde o usuário deve entrar o peso e altura e o programa deve exibir o IMC. Dependendo da faixa do IMC deve informar se o usuário está abaixo do peso, peso normal, sobrepeso, obesidade mórbida. Desafio extra: Apresente as informações em cores azul para abaixo do peso, verde peso normal, sobrepeso amarlo e obesidade vermelho</p>
+    <p>
+        <label for="peso">Digite o seu peso:</label>
+        <input type="text" id="peso">
+        <label for="altura">Digite a sua altura:</label>
+        <input type="text" id="altura"><br>
+        <input type="button" value="calcular" id="btnCalcular" onclick="calcular()">
+        <div id="resultadoAbaixo"></div>
+        <div id="resultadoNormal"></div>
+        <div id="resultadoAcima"></div>
+        <div id="resultadoObeso"></div>
+    </p>
+
+    <h1>Exercício 4</h1>
+    <p>Crie um script em que o usuário entre com o login e senha e exiba uma mensagem com alert caso os dados estejam corretos ou incorretos</p>
+    <p>
+        <label for="usuario">Usuário:</label><br>
+        <input type="text" id="usuario"><br>
+        <label for="senha">Senha:</label><br>
+        <input type="password" id="senha"><br>
+        <input type="button" value="Entrar" id="btnEntrar" onclick="averiguar()">
+    </p>
+
+
+    <h1>Exercício 5</h1>
+    <p>Crie um novo documento HTML em que o usuário entre com o primeiro valor de uma Progressão Aritmética (PA) a razão da PA e a quantidade de termos da PA e gere a serie. Dica: use uma lista para armazenar a PA e exibir em tela.</p>
+    <p>
+        <label for="a1">Primeiro valor da PA:</label>
+        <input type="text" id="a1"><br>
+        <label for="razao">Razão da PA:</label>
+        <input type="text" id="r"><br>
+        <label for="nt">Quantidade de termos:</label>
+        <input type="text" id="nt"><br>
+        <input type="button" value="Criar PA" id="btnCriar" onclick="criar_pa()">
+        <div id="lista"></div>
+        <div id="resultado"></div>
+        </p>
+</body>
+</html>
